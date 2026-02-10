@@ -1,0 +1,33 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Connect to OpenClaw Gateway",
+        "description": "Enter the connection details for your local OpenClaw gateway.",
+        "data": {
+          "gateway_host": "Gateway Host",
+          "gateway_port": "Gateway Port",
+          "gateway_token": "Gateway Token (optional)"
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "Cannot connect to OpenClaw gateway. Check the host and port."
+    },
+    "abort": {
+      "already_configured": "OpenClaw is already configured"
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "OpenClaw Settings",
+        "data": {
+          "gateway_host": "Gateway Host",
+          "gateway_port": "Gateway Port",
+          "gateway_token": "Gateway Token (optional)"
+        }
+      }
+    }
+  }
+}

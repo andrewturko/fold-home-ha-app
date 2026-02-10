@@ -1,0 +1,39 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Connect to OpenClaw Gateway",
+        "description": "Enter the connection details for your local OpenClaw gateway. The gateway typically runs on the same machine as Home Assistant.",
+        "data": {
+          "gateway_host": "Gateway Host",
+          "gateway_port": "Gateway Port",
+          "gateway_token": "Gateway Token (optional)"
+        },
+        "data_description": {
+          "gateway_host": "Hostname or IP address of the OpenClaw gateway (usually localhost)",
+          "gateway_port": "Port number (default: 3033)",
+          "gateway_token": "API token if authentication is enabled on the gateway"
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "Cannot connect to OpenClaw gateway. Please verify the gateway is running and the host/port are correct."
+    },
+    "abort": {
+      "already_configured": "OpenClaw is already configured. You can modify settings in the integration options."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "OpenClaw Settings",
+        "description": "Update your OpenClaw gateway connection settings.",
+        "data": {
+          "gateway_host": "Gateway Host",
+          "gateway_port": "Gateway Port",
+          "gateway_token": "Gateway Token (optional)"
+        }
+      }
+    }
+  }
+}
